@@ -1,0 +1,12 @@
+
+[2026-02-16 15:46:02.328828]
+User:  Jarvis what is dpms?
+JARVIS: **DPMS** = **Display Power Management Signaling**.
+
+It’s a feature (common in monitors/Linux/X11 setups) that lets the system save power by controlling the screen state after inactivity:
+
+- **On** (normal)
+- **Standby / Suspend** (low power)
+- **Off** (screen powered down)
+
+In short: DPMS is what automatically turns your display into power-saving modes when you’re idle.
